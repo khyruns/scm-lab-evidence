@@ -8,3 +8,4 @@
 | Merge result | merged into main, merge commit abc1234, date |
 | Affected files | session2/traceability-note.md |
 | Verification | how you checked the acceptance criteria |
+| Approval Status | at least two approval |
