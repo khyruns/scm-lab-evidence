@@ -1,0 +1,3 @@
+Q1: Every issues and pull requests need human judgement before it can be merge into the project making it easier to govern change.
+Q2: It happen due to multiple branch updated the same file while commit it to the main, making some update conflict one another and needed to be resolve by human interaction. It can be reduce by making issues so that the other teams know what file are being fix or working on.
+Q3: All of non-commited file will be lost if the programmer directly pull from the main without staging or commit their file.
